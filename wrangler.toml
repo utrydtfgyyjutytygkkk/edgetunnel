@@ -2,3 +2,7 @@ name = "my-node"
 main = "src/worker-vless.js"
 compatibility_date = "2024-11-27"
 keep_vars = true
+workers_dev = true
+
+[observability]
+enabled = true
