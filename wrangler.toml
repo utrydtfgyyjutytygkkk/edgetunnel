@@ -1,4 +1,4 @@
 name = "my-node"
 main = "src/worker-vless.js"
-compatibility_date = "2024-04-15"
+compatibility_date = "2024-11-27"
 keep_vars = true
