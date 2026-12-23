@@ -1,10 +1,4 @@
 name = "my-node"
 main = "src/worker-vless.js"
 compatibility_date = "2024-04-15"
-
-[vars]
-# UUID = "example_dev_token"
-
-
-
-
+keep_vars = true
