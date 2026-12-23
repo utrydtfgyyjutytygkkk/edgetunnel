@@ -5,3 +5,4 @@ keep_vars = true
 
 [observability.logs]
 enabled = true
+# redeploy
