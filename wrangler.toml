@@ -1,7 +1,6 @@
 name = "my-node"
 main = "src/worker-vless.js"
 compatibility_date = "2025-01-01"
-compatibility_flags = ["nodejs_compat"]
 keep_vars = true
 workers_dev = true
 
